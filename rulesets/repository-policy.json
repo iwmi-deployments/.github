@@ -1,0 +1,12 @@
+{
+  "name": "org-repository-policy",
+  "target": "repository",
+  "enforcement": "active",
+  "conditions": { "repository_name": { "include": ["~ALL"], "exclude": [], "protected": true } },
+  "rules": [
+    { "type": "repository_delete" },
+    { "type": "repository_transfer" },
+    { "type": "repository_visibility", "parameters": { "internal": false, "private": false } }
+  ],
+  "bypass_actors": [ { "actor_id": 1, "actor_type": "OrganizationAdmin", "bypass_mode": "always" } ]
+}
