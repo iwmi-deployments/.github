@@ -1,4 +1,4 @@
-# IWMI Deployments
+<img src="https://raw.githubusercontent.com/iwmi-deployments/.github/main/assets/banner-profile.png" alt="IWMI Deployments: web apps for water research" width="100%">
 
 This organisation is where [International Water Management Institute (IWMI)](https://www.iwmi.org) web apps are built and deployed. IWMI is a [CGIAR](https://www.cgiar.org) research centre.
 
@@ -27,3 +27,7 @@ The policy covers four rules:
 - **Source code** is published in an open archive at the first public release.
 
 To report a security problem, see [SECURITY.md](https://github.com/iwmi-deployments/.github/blob/main/SECURITY.md). For anything else, email [iwmi@cgiar.org](mailto:iwmi@cgiar.org).
+
+---
+
+<img src="https://raw.githubusercontent.com/iwmi-deployments/.github/main/assets/footer.png" alt="International Water Management Institute (IWMI)" width="100%">

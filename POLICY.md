@@ -1,4 +1,4 @@
-# Repository and data policy
+<img src="https://raw.githubusercontent.com/iwmi-deployments/.github/main/assets/banner-policy.png" alt="Repository and data policy. Draft v0.1 for approval by the IWMI Research Group Lead" width="100%">
 
 > **Draft v0.1.** For approval by the IWMI Research Group Lead. It applies to every repository in `iwmi-deployments`.
 
@@ -71,3 +71,7 @@ Credit dataset providers as each app's `docs/DATA-POLICY.md` lists them. The IWM
 
 - **Owner:** the IWMI Research Group Lead for each app approves licence exceptions, data classifications and the Terms of use.
 - **Contact:** [iwmi@cgiar.org](mailto:iwmi@cgiar.org).
+
+---
+
+<img src="https://raw.githubusercontent.com/iwmi-deployments/.github/main/assets/footer.png" alt="International Water Management Institute (IWMI)" width="100%">
