@@ -1,6 +1,6 @@
 # <App name> data policy
 
-> Template from `iwmi-deployments/.github` ([policy](../POLICY.md) §3 and §5). Approved by <RG Lead name>, Research Group Lead, on <date>.
+> Template from `iwmi-deployments/.github` ([policy](../POLICY.md) §3 and §5). Signed off by IWMI Legal (`.compliance/approvals.yml`); exceptions confirmed by the Research Group Lead (`.compliance/exceptions.yml`).
 
 This policy covers every dataset <App name> shows, computes, stores or receives. It applies the [CGIAR Open and FAIR Data Assets Policy](https://cgspace.cgiar.org/server/api/core/bitstreams/3c39bf16-b35d-4faa-b509-b29d045a9144/content) (2021):
 - **[CGIAR §4.1.b.i]** Data is Open Access by default under a permissive Creative Commons or similar licence (e.g. CC0 or CC BY). Code is MIT or GNU.

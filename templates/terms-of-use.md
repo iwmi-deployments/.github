@@ -1,6 +1,6 @@
 # Terms of use
 
-> **DRAFT, not legal advice.** For approval by <RG Lead name>, Research Group Lead, IWMI, who also sets the effective date at launch.
+> **DRAFT, not legal advice.** For sign-off by IWMI Legal, recorded in `.compliance/approvals.yml` (policy §5, ORG-02). Remove this line and set the effective date at launch.
 > Template from `iwmi-deployments/.github` (policy §5). Replace every `<…>` and delete sections that don't apply.
 
 Effective date: set at launch

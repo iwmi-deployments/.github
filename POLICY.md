@@ -7,7 +7,7 @@ The policy applies three IWMI and CGIAR policies to the code and data kept here:
 - [IWMI's policy on intellectual property](https://www.iwmi.org/wp-content/uploads/2024/12/ip-policy_international-water-management-institute.pdf), which follows the CGIAR Principles on the Management of Intellectual Assets
 - the [IWMI terms of use](https://www.iwmi.org/terms-of-use/)
 
-Where this page and those policies differ, the policies win.
+Where this page and those policies differ, the policies win. The full rule register, with sources, quotes and the checker that enforces it, is the `iwmi-cgiar-compliance` skill (`references/rules.md`). Where this page and the register differ, the register wins (ORG-05).
 
 Each rule says where it comes from:
 - **[CGIAR]** marks the FAIR policy's own text.
@@ -35,6 +35,12 @@ Each rule says where it comes from:
   - is confirmed in writing by the Research Group Lead;
   - is recorded in the app's `docs/DATA-POLICY.md`, with its reason and its end (at the latest, the public launch);
   - never covers secrets, personal data or another party's restricted data, whose rules always apply.
+- **Public preview (staging) [IWMI practice, STG-04]:** a staging site anyone with the link can open, before the public release. The source stays private, and every private-stage rule still applies. It also meets five conditions:
+  1. A permanent banner on every page says it is a preview, not an official IWMI release, and that figures are illustrative.
+  2. Search engines are kept out with `noindex` (a meta tag or an `X-Robots-Tag` header), on preview builds only. The checker blocks a preview without it.
+  3. It holds test or illustrative data only: never personal or Restricted data.
+  4. Legal pages may stay visible as drafts.
+  5. The Research Group Lead confirms the preview once, in writing, recorded in the repo.
 - **Metadata [CGIAR §4.1.a.iv, Annex 2 vii]:** publish metadata for every app and dataset in CGSpace, even when the asset itself is closed. For closed assets, do this within 6 months of the project's end at the latest.
 - **At the first public release:**
   1. Export the release tag with no git history.
@@ -83,7 +89,7 @@ Every app has, before its public launch [IWMI practice]:
 - `docs/legal/privacy.md`: what is collected, browser storage, server logs, third parties, children, contact. Start from [templates/privacy.md](templates/privacy.md).
 - `docs/DATA-POLICY.md`: data classes, inventory with licences and dates, loosened rules and their RG Lead approvals. Start from [templates/DATA-POLICY.md](templates/DATA-POLICY.md).
 
-All three are drafts until the Research Group Lead approves them and sets the effective date at launch. They are not legal advice. Consult IWMI's legal office before you add uploads, accounts or payments.
+Before the public release, IWMI Legal signs off each legal document, and the sign-off is recorded in `.compliance/approvals.yml` with the file's sha256 [IWMI practice, ORG-02]. A public document carries no DRAFT marker or placeholder (ORG-03). Drafts may be shown on a public preview. The templates are not legal advice. Consult IWMI Legal before you add uploads, accounts or payments.
 
 ## 6. Attribution
 
@@ -95,7 +101,7 @@ Credit dataset providers as each app's `docs/DATA-POLICY.md` lists them. The IWM
 
 ## 7. Ownership and contact
 
-- **Owner:** the IWMI Research Group Lead for each app approves licence exceptions, loosened rules before launch, data classifications, and the legal documents in §5.
+- **Owner:** the IWMI Research Group Lead for each app approves licence exceptions, rules loosened before launch (including a public preview) and data classifications, recorded in `.compliance/exceptions.yml`. IWMI Legal signs off the legal documents in §5.
 - **Contact:** [iwmi@cgiar.org](mailto:iwmi@cgiar.org).
 
 ---
