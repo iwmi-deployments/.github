@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/iwmi-deployments/.github/blob/main/SECURITY.md
+    about: Don't open a public issue for security problems. Use private vulnerability reporting or email.
+  - name: Repository and data policy
+    url: https://github.com/iwmi-deployments/.github/blob/main/POLICY.md
+    about: Licences, data classes and release rules for every repository here.
