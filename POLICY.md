@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/iwmi-deployments/.github/main/assets/banner-policy.png" alt="Repository and data policy. Draft v0.1 for approval by the IWMI Research Group Lead" width="100%">
+<img src="https://raw.githubusercontent.com/iwmi-deployments/.github/main/assets/banner-policy.png" alt="Repository and data policy. Draft v0.2 for approval by the IWMI Research Group Lead" width="100%">
 
 > **Draft v0.2.** For approval by the IWMI Research Group Lead. It applies to every repository in `iwmi-deployments`.
 
